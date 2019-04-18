@@ -8,7 +8,7 @@
 
 11/04/2019 - We met up and discussed about the Questions, Options, Criteria. We wrote the tables together and thought that it would be a good idea to also use the colors and fonts we decided upon last time. To continue, we needed to start with the designs. We had a first draft of the design from the laboratory test so we wanted to see what remains and what can be removed. At the end of the day we had a plan on how to do it. We decided that each of us will make a storyboard at home.
 
-14/04/2019 - After scanning the storyboards to have them included in the documentation, we had the sketches and wireframes left. Me and Madalina focused on doing the sketches with the right tools. After finishing, Diana worked on the wireframes so we put all of those together in the Scholarly HTML.
+14/04/2019 - After scanning the storyboards to have them included in the documentation, we had the sketches and wireframes left. Bianca and Madalina focused on doing the sketches with the right tools. After finishing, Diana worked on the wireframes so we put all of those together in the Scholarly HTML.
 
 18/04/2019 - (PRESENTATION AT 14:00)
 
